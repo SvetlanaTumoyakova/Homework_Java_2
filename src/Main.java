@@ -1,13 +1,22 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-void main() {
-    //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-    // to see how IntelliJ IDEA suggests fixing it.
-    IO.println(String.format("Hello and welcome!"));
+import java.util.Scanner;
 
-    for (int i = 1; i <= 5; i++) {
-        //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-        // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-        IO.println("i = " + i);
+class Main {
+    void main() {
+        int size = 5;
+        int countChar = 3;
+        char ch1 = '*';
+        char ch2 = ' ';
+
+        for (int i = 0; i < size; i++) {
+            for (int row = 0; row < countChar; row++) {
+                for (int j = 0; j < size; j++) {
+                    char symbol = ((i + j) % 2 == 0) ? ch1 : ch2;
+                    for (int col = 0; col < countChar; col++) {
+                        System.out.print(symbol);
+                    }
+                }
+                System.out.println();
+            }
+        }
     }
 }
